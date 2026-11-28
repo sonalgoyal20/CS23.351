@@ -210,14 +210,87 @@ Lakshmangarh, Rajasthan
     <td>28</td>
     <td>Dijkstra's Algorithm</td>
     <td><a href="#program-28-Dijkstra's-Algorithm">Program 28</a></td>
-    
+  </tr>
+  
+  <tr>
+    <td>29</td>
+    <td>Complexity Analysis of Dijkstra and Bellman-Ford Algorithms</td>
+    <td><a href="#program-29-complexity-analysis-of-dijkstra-and-bellman-ford-algorithms">Program 29</a></td>
+  </tr>
+
+  <tr>
+    <td>30</td>
+    <td>Complexity Analysis of Prim's and Kruskal's Algorithms</td>
+    <td><a href="#program-30-complexity-analysis-of-prims-and-kruskals-algorithms">Program 30</a></td>
+  </tr>
+
+  <tr>
+    <td>31</td>
+    <td>Prim's Algorithm</td>
+    <td><a href="#program-31-prims-algorithm">Program 31</a></td>
+  </tr>
+
+  <tr>
+    <td>32</td>
+    <td>Kruskal's Algorithm</td>
+    <td><a href="#program-32-kruskals-algorithm">Program 32</a></td>
+  </tr>
+
+  <tr>
+    <td>33</td>
+    <td>Minimum Spanning Tree (MST)</td>
+    <td><a href="#program-33-minimum-spanning-tree-mst">Program 33</a></td>
+  </tr>
+
+  <tr>
+    <td>34</td>
+    <td>Floyd-Warshall Algorithm</td>
+    <td><a href="#program-34-floyd-warshall-algorithm">Program 34</a></td>
+  </tr>
+
+  <tr>
+    <td>35</td>
+    <td>Floyd-Warshall Algorithm Using User Input</td>
+    <td><a href="#program-35-floyd-warshall-algorithm-using-user-input">Program 35</a></td>
+  </tr>
+
+  <tr>
+    <td>36</td>
+    <td>Floyd-Warshall Algorithm with Source and Destination Input</td>
+    <td><a href="#program-36-floyd-warshall-algorithm-with-source-and-destination-input">Program 36</a></td>
+  </tr>
+
+  <tr>
+    <td>37</td>
+    <td>Finding the Minimum Distance Between Two Vertices Using Floyd-Warshall Algorithm</td>
+    <td><a href="#program-37-finding-the-minimum-distance-between-two-vertices-using-floyd-warshall-algorithm">Program 37</a></td>
+  </tr>
+
+  <tr>
+    <td>38</td>
+     <td>Comparison of Fibonacci Series Using Dynamic Programming and Recursion</td>
+    <td><a href="#program-37-comparison-of-fibonacci-series-using-dynamic-programming-and-recursion">Program 38</a></td>
+  </tr>
+
+  <tr>
+    <td>39</td>
+    <td>0/1 Knapsack Problem</td>
+    <td><a href="#program-38-0-1-knapsack-problem">Program 39</a></td>
+  </tr>
+
+  <tr>
+    <td>40</td>
+    <td>Fractional Knapsack Problem</td>
+    <td><a href="#program-39-fractional-knapsack-problem">Program 40</a></td>
+  </tr>
+  
 </table>
 
 
 ---
 
 <div style="page-break-after: always;"></div>
-
+    
 # Program 1: Basic Concepts of Python
 
 ## Aim
